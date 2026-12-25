@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Asep Irfan Setiawan, forklift driver</title>
+<meta name="claude:search" content="A playful 3D portfolio set in a miniature Indonesia. Scrolling drives a yellow forklift along a road from the mountains of Garut to the factories of Cikarang, past every stop in an engineer's career. Visitors can also take the wheel, knock over letters, cones and barrels, scare chickens, and lift thirteen project crates in a warehouse. Inspired by driving portfolios.">
+<meta name="description" content="Scroll to ride a forklift through the career of Asep Irfan Setiawan, or take the wheel yourself.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#CFE8EC">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="stage" tabindex="0" role="application" aria-label="Miniature world with a forklift. Scroll or use Page Down to follow the story, or drive with W A S D and lift with Space."></canvas>
+<header><a href="#start" id="home">Asep Irfan Setiawan</a><button id="sound" type="button" aria-pressed="false">Sound off</button><button id="drive" type="button" aria-pressed="false">Take the wheel</button><button id="hire" type="button">Contact</button><button id="work" type="button" class="cta" aria-pressed="false">Projects</button></header>
+<main id="cap" aria-live="polite"></main>
+<nav id="stops" aria-label="Stops along the road"></nav>
+<div id="pad" aria-hidden="true"><div id="stick"><i></i></div><button id="lift" type="button">Lift</button></div>
+<div id="run"></div>
+<dialog id="sheet" aria-labelledby="sheet-title"><button id="close" type="button" class="cta">Close</button><div id="paper"></div></dialog>
+<div id="load" role="status"><p>Warming up the forklift</p><div><i></i></div></div>
+<noscript><p>This page needs JavaScript. Reach Asep at asepirfans.9c@gmail.com.</p></noscript>
+<script type="module" src="page.js"></script>
+</body>
+</html>
